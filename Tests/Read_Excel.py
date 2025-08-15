@@ -151,8 +151,8 @@ def main():
     db = DBHelper()
 
     try:
-        compare_provinces(reader, db)
-        compare_districts(reader, db)
+        #compare_provinces(reader, db)
+        #compare_districts(reader, db)
         compare_wards(reader, db)
     finally:
         db.close()

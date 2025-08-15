@@ -1,5 +1,3 @@
-# 📄 File: Utils/excel_reader.py
-
 import pandas as pd
 import os
 
